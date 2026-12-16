@@ -1,6 +1,6 @@
 cask "seyal" do
-  version "2026.12.15"
-  sha256 "db3be1ae70f83bc6e12f19aa529f3d6908d22e1f4066d64eddfeda82b34b456b"
+  version "2026.12.16"
+  sha256 "f2685f61499d6aa223e1fd45fbd638283223fd5c81a8d36be7b4db405a2d5437"
 
   url "https://github.com/seyal-org/seyal/releases/download/v#{version}/Seyal-#{version}-darwin-arm64.app.zip"
   name "Seyal"
