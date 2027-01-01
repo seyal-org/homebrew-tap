@@ -1,8 +1,8 @@
 cask "seyal@beta" do
-  version "0.0.1-beta.6"
-  sha256 "a768b7923e4b2d5b459501711df5e42aa4a92080181659b3e62b1d7f05d5154e"
+  version "1.1.0-beta.1"
+  sha256 "066c5ad0122e600f2f3bca0636d9de1bc22c456bd36ee41eca6b8e6b01460d56"
 
-  url "https://github.com/seyal-org/seyal/releases/download/v0.0.1-beta.6/Seyal-0.0.1-beta.6-darwin-arm64.app.zip"
+  url "https://github.com/seyal-org/seyal/releases/download/v1.1.0-beta.1/Seyal-1.1.0-beta.1-darwin-arm64.app.zip"
   name "Seyal Beta"
   desc "Native terminal and agent execution workspace"
   homepage "https://github.com/seyal-org/seyal"
